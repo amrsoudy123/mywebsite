@@ -1,0 +1,152 @@
+/* تنسيقات عامة للصفحة */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    font-weight: 600;
+    text-align: right; /* لجعل النص يبدأ من اليمين */
+}
+
+.container {
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+    
+}
+
+
+/* تنسيقات رأس الصفحة */
+header {
+    /*background-color: #4b7cae;*/
+    background-image:url(img/circuit.jpg);
+    background-size:300px;
+    background-repeat: repeat;
+    color: #900606;
+    padding: 20px 0;
+    text-align: center;
+    text-shadow: 3px 3px 5px rgb(26, 83, 82);
+    font-family: "Cairo", sans-serif;
+}
+
+.header-content {
+    padding:20px;
+}
+
+.profile-pic {
+    border-radius: 50%; /* لجعل الصورة دائرية */
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 5px solid #ffffff;
+    box-shadow: 4 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 10px 5px;
+}
+
+header p {
+    font-size: 1.5em;
+    color: #f9fcfe;
+    font-family: "Cairo", sans-serif;
+}
+.nav{
+    background-color:#5cbbfa;
+    text-align: center;
+    padding:10px;
+    position: sticky;
+    top:0;
+    box-shadow: 0 3px 5px rgb(73, 71, 71) ;
+}
+button{
+    width: 170px;
+    padding: 10px;
+    border:none;
+    background:none;
+    outline: none;
+    font-size: 18px;
+   
+    border-radius: 15px;
+    margin:auto;
+    min-width: 5%;
+    font-family: "Cairo", sans-serif;
+    
+    
+}
+button:hover{
+    background-color: #e0e5e8;
+    box-shadow: 0 0 8px rgb(239, 239, 239);
+    font-weight: 800;
+    transition: 0.5s;
+}
+
+/* تنسيقات الأقسام الرئيسية */
+main {
+    padding: 20px 0;
+}
+
+section {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-family: "Cairo", sans-serif;
+
+}
+
+section h2 {
+    color: #3498db;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none; /* إزالة النقاط */
+    padding: 0;
+}
+
+ul li {
+    background: #8dd8eb;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* تنسيقات الجزء السفلي */
+footer {
+    background-image: url(img/pexels.jpg);
+    background-size: 100%;
+    color: #0f0101;
+    text-align:center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-family: "Cairo", sans-serif;
+
+}
+@media only screen and (max-width:900px){
+   button{
+    width: 100%;
+    border: #fbfcfc solid 2px;
+    
+    }
+    .nav{
+        position: static;
+    }
+    
+}
